@@ -1,5 +1,9 @@
 # Custom Folder Order
 
+<p align="center">
+  <img src="assets/icon-128.png" width="128" height="128" alt="Custom Folder Order icon"/>
+</p>
+
 [简体中文](README.zh-CN.md)
 
 A WebStorm / IntelliJ Platform plugin that lets you sort folders in the **Project view** using custom per-directory rules and a dedicated subfolder ordering window.

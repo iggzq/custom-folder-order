@@ -1,7 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
-  <path d="M4 10.5A2.5 2.5 0 0 1 6.5 8h9l3 3h15A2.5 2.5 0 0 1 36 13.5v14a2.5 2.5 0 0 1-2.5 2.5h-27A2.5 2.5 0 0 1 4 27.5z" fill="#548AF7"/>
-  <path d="M8 14h24v14H8z" fill="#1E1F22" fill-opacity="0.9"/>
-  <path d="M14 17.5h12v2H14zM14 21h8v2h-8zM14 24.5h12v2H14z" fill="#9BB8FF"/>
-  <path d="M31.8 18.2l2.4 2.6h-1.7v3.4h-1.4v-3.4h-1.7z" fill="#9BB8FF"/>
-  <path d="M31.8 28.4l2.4-2.6h-1.7v-3.4h-1.4v3.4h-1.7z" fill="#9BB8FF"/>
+  <defs>
+    <linearGradient id="folder" x1="6" y1="10" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4C86FF"/>
+      <stop offset="1" stop-color="#1F5AF0"/>
+    </linearGradient>
+    <linearGradient id="light" x1="8" y1="14" x2="20" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A8CAFF"/>
+      <stop offset="1" stop-color="#6FA4FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M5 9.5A2.5 2.5 0 0 1 7.5 7h7.1a2.5 2.5 0 0 1 1.9.9l1.9 2.2h11.1A2.5 2.5 0 0 1 32 12.6V15H5z" fill="#2E63E8"/>
+  <path d="M5 13.5A2.5 2.5 0 0 1 7.5 11h25a2.5 2.5 0 0 1 2.5 2.5v18a2.5 2.5 0 0 1-2.5 2.5h-25A2.5 2.5 0 0 1 5 31.5z" fill="url(#folder)"/>
+  <circle cx="10.6" cy="17.2" r="1.7" fill="url(#light)"/>
+  <circle cx="10.6" cy="21.7" r="1.7" fill="url(#light)"/>
+  <circle cx="10.6" cy="26.2" r="1.7" fill="url(#light)"/>
+  <rect x="13.6" y="16" width="10.6" height="2.4" rx="1.2" fill="#FFFFFF"/>
+  <rect x="13.6" y="20.5" width="10.6" height="2.4" rx="1.2" fill="#FFFFFF"/>
+  <rect x="13.6" y="25" width="10.6" height="2.4" rx="1.2" fill="#FFFFFF"/>
+  <path d="M29.8 15.9l3 3.5h-6z" fill="#FFFFFF"/>
+  <path d="M29.8 27.7l3-3.5h-6z" fill="#9CC4FF"/>
 </svg>

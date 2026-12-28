@@ -1,5 +1,9 @@
 # Custom Folder Order
 
+<p align="center">
+  <img src="assets/icon-128.png" width="128" height="128" alt="Custom Folder Order icon"/>
+</p>
+
 [English](README.md)
 
 一个 WebStorm / IntelliJ Platform 插件，用于在 **Project 视图** 中按自定义规则对文件夹排序，并提供独立的子文件夹排序窗口。
