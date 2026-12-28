@@ -72,7 +72,7 @@ Example: `* => src, components, hooks` puts `src` first in every directory, then
 
 Requirements:
 
-- JDK 21 (Gradle toolchain auto-detection)
+- JDK 17 (Gradle toolchain auto-detection)
 - Gradle wrapper (9.2.1)
 - WebStorm 2026.1+ for local development
 

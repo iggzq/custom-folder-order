@@ -72,7 +72,7 @@ unzip -o build/distributions/custom-folder-order-0.1.0.zip \
 
 环境要求：
 
-- JDK 21（Gradle toolchain 自动检测）
+- JDK 17（Gradle toolchain 自动检测）
 - Gradle Wrapper（9.2.1）
 - 本地开发需要 WebStorm 2026.1+
 
