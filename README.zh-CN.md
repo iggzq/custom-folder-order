@@ -122,3 +122,18 @@ src/main/kotlin/com/foldersort/
 - `ProjectViewComparatorService` 监听 Project View 生命周期事件，在每次树更新前通过 `AbstractProjectViewPane.installComparator(...)` 安装自定义比较器。
 - `FolderOrderComparator` 包装默认的 `GroupByTypeComparator`，只对存在匹配规则的文件夹应用自定义优先级，其余情况完全交给平台比较器。
 - 排序规则只影响 Project 视图展示，不会重命名或移动磁盘上的文件和目录。
+
+## 开源协议
+
+本项目采用 [MIT License](LICENSE)。
+
+## 发布到 JetBrains Marketplace
+
+首次发布需要登录 [JetBrains Marketplace 作者页面](https://plugins.jetbrains.com/author/me)，创建 Vendor Profile 并手动上传插件，同时填写开源协议（MIT）、源码地址和标签。
+
+仓库首次上传完成后，后续版本可以通过 Gradle 发布：
+
+```bash
+./gradlew publishPlugin -PintellijPlatformPublishingToken=<your-marketplace-token>
+# 或者设置环境变量 JETBRAINS_MARKETPLACE_TOKEN
+```

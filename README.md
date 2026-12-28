@@ -122,3 +122,18 @@ src/main/kotlin/com/foldersort/
 - `ProjectViewComparatorService` listens to Project View lifecycle events and installs a custom comparator via `AbstractProjectViewPane.installComparator(...)` right before tree updates.
 - `FolderOrderComparator` wraps the default `GroupByTypeComparator` and applies custom ranks only when a matching folder rule exists; all other comparisons are delegated to the platform comparator.
 - Ordering rules are purely presentational: no files or directories are renamed or moved on disk.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+## Publishing to JetBrains Marketplace
+
+The first plugin release must be uploaded manually from the [JetBrains Marketplace author profile](https://plugins.jetbrains.com/author/me) together with the vendor profile, license (MIT), source code URL, and tags.
+
+After the first release exists, subsequent versions can be uploaded with Gradle:
+
+```bash
+./gradlew publishPlugin -PintellijPlatformPublishingToken=<your-marketplace-token>
+# or set JETBRAINS_MARKETPLACE_TOKEN in the environment
+```

@@ -61,8 +61,14 @@ intellijPlatform {
         }
 
         vendor {
-            name = "foldersort"
+            name = "iggzq"
+            url = "https://github.com/iggzq"
         }
+    }
+
+    publishing {
+        token = providers.gradleProperty("intellijPlatformPublishingToken")
+            .orElse(providers.environmentVariable("JETBRAINS_MARKETPLACE_TOKEN"))
     }
 }
 

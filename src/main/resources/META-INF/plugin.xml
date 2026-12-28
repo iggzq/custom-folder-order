@@ -1,7 +1,7 @@
 <idea-plugin>
-    <id>com.foldersort.plugin</id>
+    <id>io.github.iggzq.customfolderorder</id>
     <name>Custom Folder Order</name>
-    <vendor>foldersort</vendor>
+    <vendor url="https://github.com/iggzq">iggzq</vendor>
 
     <description><![CDATA[
         <p>Sort folders in the Project view using custom per-directory ordering rules.</p>
