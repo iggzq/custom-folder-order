@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+
+# IntelliJ Platform sandbox
+.intellijPlatform/
+
+# IDE
+.idea/
+*.iml
+out/
+
+# OS / logs
+.DS_Store
+*.log
+
+# Workspace metadata
+.coloop/

@@ -1,0 +1,66 @@
+<idea-plugin>
+    <id>com.foldersort.plugin</id>
+    <name>Custom Folder Order</name>
+    <vendor>foldersort</vendor>
+
+    <description><![CDATA[
+        <p>Sort folders in the Project view using custom per-directory ordering rules.</p>
+        <ul>
+            <li>Configure global folder patterns such as <code>src, components, hooks, utils</code>.</li>
+            <li>Override the order for individual directories with project-relative paths.</li>
+            <li>Right-click a folder in the Project view and use <b>Custom Folder Order</b> &gt; <b>Arrange Subfolders...</b> to reorder its direct subfolders in a dedicated window with drag-and-drop.</li>
+            <li>Quickly reorder with <b>Move Folder Up</b> / <b>Move Folder Down</b>, or clear a directory rule with <b>Reset Folder Order Here</b>.</li>
+            <li>Configure rules in <b>Settings | Tools | Custom Folder Order</b>.</li>
+            <li>Rules are stored per project in <code>.idea/customFolderOrder.xml</code> and can be committed with the project.</li>
+        </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>JavaScript</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <postStartupActivity implementation="com.foldersort.startup.FolderOrderStartupActivity"/>
+        <projectConfigurable
+            parentId="tools"
+            instance="com.foldersort.settings.FolderOrderConfigurable"
+            id="com.foldersort.settings.FolderOrderConfigurable"
+            displayName="Custom Folder Order"
+            nonDefaultProject="true"/>
+    </extensions>
+
+    <actions>
+        <group
+            id="FolderOrder.ProjectViewGroup"
+            text="Custom Folder Order"
+            popup="true">
+            <action
+                id="FolderOrder.ArrangeSubfolders"
+                class="com.foldersort.actions.ArrangeSubfoldersAction"
+                text="Arrange Subfolders..."
+                description="Open a window to reorder the direct subfolders of the selected folder"/>
+            <separator/>
+            <action
+                id="FolderOrder.MoveUp"
+                class="com.foldersort.actions.MoveFolderUpAction"
+                text="Move Folder Up"
+                description="Move the selected folder up among its siblings using custom folder order"/>
+            <action
+                id="FolderOrder.MoveDown"
+                class="com.foldersort.actions.MoveFolderDownAction"
+                text="Move Folder Down"
+                description="Move the selected folder down among its siblings using custom folder order"/>
+            <separator/>
+            <action
+                id="FolderOrder.ResetHere"
+                class="com.foldersort.actions.ResetFolderOrderAction"
+                text="Reset Folder Order Here"
+                description="Remove the custom folder order rule for the selected folder's parent directory"/>
+            <action
+                id="FolderOrder.OpenSettings"
+                class="com.foldersort.actions.OpenFolderOrderSettingsAction"
+                text="Custom Folder Order Settings..."
+                description="Open the Custom Folder Order settings page"/>
+            <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>
+        </group>
+    </actions>
+</idea-plugin>
